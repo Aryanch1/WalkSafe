@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "WalkSafe",
+    "slug": "walksafe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "walksafe",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aryanmouli.walksafe"
+    },
+    "android": {
+      "package": "com.aryanmouli.walksafe",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#101B33"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-status-bar",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#101B33",
+          "image": "./assets/splash.png",
+          "imageWidth": 200,
+          "resizeMode": "contain"
+        }
+      ],
+      "expo-font",
+      "@react-native-google-signin/google-signin",
+      "expo-image-picker"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
